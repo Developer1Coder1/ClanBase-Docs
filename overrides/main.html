@@ -1,0 +1,31 @@
+
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ClanBase">
+
+  <meta property="og:title" content="ClanBase — офіційна документація">
+
+  <meta property="og:description"
+        content="Офіційний довідник ClanBase. Клани PUBG Mobile, профілі гравців, економіка, Metro Exchange, військові звання та можливості платформи.">
+
+  <meta property="og:url"
+        content="https://clanbase-docs.pages.dev/">
+
+  <meta property="og:image"
+        content="https://clanbase-docs.pages.dev/images/clanbase-preview.png">
+
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ClanBase — документация">
+  <meta name="twitter:description"
+        content="Официальная документация платформы ClanBase.">
+  <meta name="twitter:image"
+        content="https://clanbase-docs.pages.dev/images/clanbase-preview.png">
+{% endblock %}
