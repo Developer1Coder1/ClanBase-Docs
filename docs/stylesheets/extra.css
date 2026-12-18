@@ -1,86 +1,321 @@
-/* ClanBase Documentation — Custom Theme */
+
+/* ==========================================
+   CLANBASE GAMING DOCUMENTATION
+   Dark UI / Rounded Design / Neon Accents
+========================================== */
 
 :root {
+  --cb-bg: #080d19;
+  --cb-panel: #101a2d;
+  --cb-panel-hover: #172641;
   --cb-blue: #398bff;
-  --cb-cyan: #36c5f0;
-  --cb-dark: #0b1120;
+  --cb-cyan: #42d5ff;
+  --cb-border: rgba(105, 160, 255, 0.16);
+  --cb-radius: 18px;
 }
 
-/* Загальний вигляд */
+/* Main background */
+
 [data-md-color-scheme="slate"] {
-  --md-default-bg-color: #0b1120;
-  --md-default-bg-color--light: #111b2e;
-  --md-primary-fg-color: #101a2d;
+  --md-default-bg-color: var(--cb-bg);
+  --md-default-bg-color--light: #0d1525;
+  --md-default-bg-color--lighter: #131f33;
+  --md-primary-fg-color: #101a30;
+  --md-primary-fg-color--dark: #0b1324;
   --md-accent-fg-color: var(--cb-cyan);
+  --md-typeset-a-color: #65aaff;
 }
 
-/* Верхня панель */
+/* Header */
+
 .md-header {
-  background: #101a2d;
-  border-bottom: 1px solid rgba(80, 150, 255, 0.18);
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.18);
+  background: rgba(12, 21, 39, 0.96);
+  border-bottom: 1px solid var(--cb-border);
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.25);
 }
 
-/* Вкладки */
-.md-tabs {
-  background: #101a2d;
-}
-
-/* Посилання */
-.md-nav__link--active,
-.md-nav__link:hover {
-  color: var(--cb-blue) !important;
-}
-
-/* Акцентні заголовки */
-.md-typeset h1 {
-  font-weight: 800;
-  letter-spacing: -0.7px;
-}
-
-.md-typeset h2 {
-  font-weight: 700;
-  border-bottom: 1px solid rgba(100, 150, 220, 0.18);
-  padding-bottom: 8px;
-}
-
-/* Картки та блоки */
-.md-typeset .admonition,
-.md-typeset details {
+.md-header__button {
   border-radius: 12px;
-  border-width: 0 0 0 3px;
-}
-
-/* Таблиці */
-.md-typeset table:not([class]) {
-  border-radius: 10px;
-  overflow: hidden;
-}
-
-/* Пошук */
-.md-search__form {
-  border-radius: 12px;
-}
-
-/* Код */
-.md-typeset pre {
-  border: 1px solid rgba(100, 150, 220, 0.15);
-  border-radius: 12px;
-}
-
-/* Кнопки */
-.md-typeset .md-button {
-  border-radius: 9px;
   transition: 0.2s ease;
 }
 
-.md-typeset .md-button:hover {
-  transform: translateY(-2px);
+.md-header__button:hover {
+  background: rgba(57, 139, 255, 0.13);
 }
 
-/* Мобільні пристрої */
+/* Navigation tabs */
+
+.md-tabs {
+  background: #0d1729;
+  border-bottom: 1px solid var(--cb-border);
+}
+
+.md-tabs__link {
+  opacity: 0.75;
+  transition: 0.2s ease;
+}
+
+.md-tabs__link:hover,
+.md-tabs__link--active {
+  opacity: 1;
+  color: var(--cb-cyan);
+}
+
+/* Content area */
+
+.md-main {
+  background:
+    radial-gradient(
+      ellipse at 80% 0%,
+      rgba(30, 100, 210, 0.09),
+      transparent 45%
+    ),
+    var(--cb-bg);
+}
+
+.md-content {
+  padding-top: 18px;
+}
+
+.md-content__inner {
+  padding-bottom: 50px;
+}
+
+/* Typography */
+
+.md-typeset h1 {
+  font-size: 2.15rem;
+  font-weight: 850;
+  letter-spacing: -1px;
+  color: #f2f6ff;
+}
+
+.md-typeset h2 {
+  font-weight: 750;
+  letter-spacing: -0.4px;
+  border-bottom: 1px solid var(--cb-border);
+  padding-bottom: 12px;
+  margin-top: 2em;
+}
+
+.md-typeset h3 {
+  font-weight: 700;
+}
+
+.md-typeset {
+  line-height: 1.8;
+}
+
+/* Rounded navigation */
+
+.md-sidebar {
+  padding-top: 18px;
+}
+
+.md-nav__link {
+  border-radius: 11px;
+  padding: 7px 11px;
+  margin: 2px 0;
+  transition: 0.2s ease;
+}
+
+.md-nav__link:hover {
+  background: rgba(57, 139, 255, 0.10);
+  color: var(--cb-cyan) !important;
+}
+
+.md-nav__link--active {
+  background: rgba(57, 139, 255, 0.15);
+  color: #64b3ff !important;
+  font-weight: 700;
+}
+
+/* Search */
+
+.md-search__form {
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.md-search__input {
+  border-radius: 14px;
+}
+
+.md-search__output {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* Cards */
+
+.md-typeset .grid.cards > ul > li {
+  background: linear-gradient(
+    145deg,
+    #14233b,
+    #0e192c
+  );
+  border: 1px solid var(--cb-border);
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.16);
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover {
+  transform: translateY(-5px);
+  border-color: rgba(66, 180, 255, 0.55);
+  box-shadow: 0 12px 35px rgba(30, 120, 255, 0.13);
+}
+
+/* Buttons */
+
+.md-typeset .md-button {
+  border-radius: 13px;
+  padding: 10px 22px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.md-typeset .md-button--primary {
+  background: linear-gradient(120deg, #246bdf, #258fda);
+  border: none;
+  box-shadow: 0 5px 18px rgba(40, 125, 255, 0.2);
+}
+
+.md-typeset .md-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(40, 125, 255, 0.25);
+}
+
+/* Admonitions */
+
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: var(--cb-radius);
+  overflow: hidden;
+  border: 1px solid var(--cb-border);
+  border-left: 4px solid var(--cb-blue);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.md-typeset .admonition-title {
+  border-radius: 0;
+}
+
+/* Tables */
+
+.md-typeset table:not([class]) {
+  display: table;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--cb-border);
+}
+
+.md-typeset table:not([class]) th {
+  background: #172944;
+}
+
+.md-typeset table:not([class]) td {
+  border-color: var(--cb-border);
+}
+
+/* Code blocks */
+
+.md-typeset pre {
+  border-radius: 16px;
+  border: 1px solid var(--cb-border);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.16);
+}
+
+.md-typeset code {
+  border-radius: 6px;
+}
+
+/* Images */
+
+.md-typeset img {
+  border-radius: 16px;
+}
+
+/* Footer */
+
+.md-footer {
+  background: #0b1425;
+  border-top: 1px solid var(--cb-border);
+}
+
+.md-footer-meta {
+  background: #080f1d;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080d19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #263d60;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #398bff;
+}
+
+/* Light theme */
+
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #f2f6fc;
+  --md-primary-fg-color: #172b4a;
+  --md-accent-fg-color: #1676df;
+}
+
+[data-md-color-scheme="default"] .md-main {
+  background: #f2f6fc;
+}
+
+[data-md-color-scheme="default"] .md-typeset .grid.cards > ul > li {
+  background: #ffffff;
+  border-color: #dce6f3;
+}
+
+[data-md-color-scheme="default"] .md-typeset h1 {
+  color: #172b4a;
+}
+
+/* Mobile */
+
 @media screen and (max-width: 768px) {
   .md-typeset h1 {
     font-size: 1.7rem;
   }
+
+  .md-content {
+    padding-top: 8px;
+  }
+
+  .md-typeset .grid.cards > ul > li {
+    border-radius: 16px;
+    padding: 17px;
+  }
+}
+
+/* Smooth animations */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.md-typeset a,
+.md-nav__link,
+.md-tabs__link {
+  transition: color 0.2s ease;
 }
