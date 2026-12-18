@@ -1,6 +1,6 @@
-
 site_name: ClanBase Documentation
-site_description: Офіційна документація Telegram-бота ClanBase
+site_description: Офіційна документація платформи ClanBase
+site_url: https://clanbase-docs.pages.dev/
 
 docs_dir: docs
 
@@ -8,21 +8,52 @@ theme:
   name: material
   language: uk
 
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: light blue
+      toggle:
+        icon: material/weather-sunny
+        name: Світла тема
+
+    - scheme: default
+      primary: indigo
+      accent: light blue
+      toggle:
+        icon: material/weather-night
+        name: Темна тема
+
+plugins:
+  - search
+
+extra_css:
+  - stylesheets/extra.css
+
 nav:
   - Українська:
       - Головна: ua/00_INDEX.md
       - Початок роботи: ua/01_START.md
       - Профіль: ua/02_PROFILE.md
       - Клани: ua/03_CLANS.md
-      - Пошук гравців: ua/04_SEARCH.md
+      - Пошук гравців: ua/04_PLAYER_SEARCH.md
       - Магазин: ua/05_SHOP.md
-      - Економіка: ua/06_ECONOMY.md
+      - Гаманець: ua/06_WALLET.md
       - Metro Exchange: ua/07_METRO.md
       - Військові звання: ua/08_RANKS.md
-      - Модерація: ua/09_MODERATION.md
+      - Чат: ua/09_CHAT.md
       - RP-команди: ua/10_RP.md
       - Події: ua/11_EVENTS.md
-      - Адміністратори: ua/12_ADMINS.md
+      - Адміністратори: ua/12_ADMIN.md
       - FAQ: ua/13_FAQ.md
 
   - Русский:
@@ -30,13 +61,13 @@ nav:
       - Начало работы: ru/01_START.md
       - Профиль: ru/02_PROFILE.md
       - Кланы: ru/03_CLANS.md
-      - Поиск игроков: ru/04_SEARCH.md
+      - Поиск игроков: ru/04_PLAYER_SEARCH.md
       - Магазин: ru/05_SHOP.md
-      - Экономика: ru/06_ECONOMY.md
+      - Кошелёк: ru/06_WALLET.md
       - Metro Exchange: ru/07_METRO.md
       - Воинские звания: ru/08_RANKS.md
-      - Модерация: ru/09_MODERATION.md
+      - Чат: ru/09_CHAT.md
       - RP-команды: ru/10_RP.md
       - События: ru/11_EVENTS.md
-      - Администраторы: ru/12_ADMINS.md
+      - Администраторы: ru/12_ADMIN.md
       - FAQ: ru/13_FAQ.md
