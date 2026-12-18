@@ -1,0 +1,41 @@
+
+site_name: ClanBase Documentation
+site_description: Офіційна документація Telegram-бота ClanBase
+
+docs_dir: .
+
+theme:
+  name: material
+  language: uk
+
+nav:
+  - Українська:
+      - Головна: ua/00_INDEX.md
+      - Початок роботи: ua/01_START.md
+      - Профіль: ua/02_PROFILE.md
+      - Клани: ua/03_CLANS.md
+      - Пошук гравців: ua/04_SEARCH.md
+      - Магазин: ua/05_SHOP.md
+      - Економіка: ua/06_ECONOMY.md
+      - Metro Exchange: ua/07_METRO.md
+      - Військові звання: ua/08_RANKS.md
+      - Модерація: ua/09_MODERATION.md
+      - RP-команди: ua/10_RP.md
+      - Події: ua/11_EVENTS.md
+      - Адміністратори: ua/12_ADMINS.md
+      - FAQ: ua/13_FAQ.md
+  - Русский:
+      - Главная: ru/00_INDEX.md
+      - Начало работы: ru/01_START.md
+      - Профиль: ru/02_PROFILE.md
+      - Кланы: ru/03_CLANS.md
+      - Поиск игроков: ru/04_SEARCH.md
+      - Магазин: ru/05_SHOP.md
+      - Экономика: ru/06_ECONOMY.md
+      - Metro Exchange: ru/07_METRO.md
+      - Воинские звания: ru/08_RANKS.md
+      - Модерация: ru/09_MODERATION.md
+      - RP-команды: ru/10_RP.md
+      - События: ru/11_EVENTS.md
+      - Администраторы: ru/12_ADMINS.md
+      - FAQ: ru/13_FAQ.md
