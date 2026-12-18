@@ -1,4 +1,5 @@
-site_name: ClanBase Documentation
+
+site_name: ClanBase
 site_description: Офіційна документація платформи ClanBase
 site_url: https://clanbase-docs.pages.dev/
 
@@ -12,11 +13,13 @@ theme:
     - navigation.tabs
     - navigation.sections
     - navigation.top
-    - navigation.indexes
     - navigation.tracking
+    - navigation.indexes
+    - navigation.expand
     - search.suggest
     - search.highlight
     - content.code.copy
+    - content.tabs.link
 
   palette:
     - scheme: slate
@@ -24,14 +27,14 @@ theme:
       accent: light blue
       toggle:
         icon: material/weather-sunny
-        name: Світла тема
+        name: Увімкнути світлу тему
 
     - scheme: default
       primary: indigo
-      accent: light blue
+      accent: blue
       toggle:
         icon: material/weather-night
-        name: Темна тема
+        name: Увімкнути темну тему
 
 plugins:
   - search
