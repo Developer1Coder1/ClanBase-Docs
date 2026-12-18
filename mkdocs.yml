@@ -16,6 +16,8 @@ theme:
     - navigation.tracking
     - navigation.indexes
     - navigation.expand
+    - navigation.path
+    - navigation.footer
     - search.suggest
     - search.highlight
     - content.code.copy
@@ -42,35 +44,69 @@ plugins:
 extra_css:
   - stylesheets/extra.css
 
+markdown_extensions:
+  - attr_list
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+
 nav:
+  - Головна: index.md
+
   - Українська:
-      - Головна: ua/00_INDEX.md
-      - Початок роботи: ua/01_START.md
-      - Профіль: ua/02_PROFILE.md
-      - Клани: ua/03_CLANS.md
-      - Пошук гравців: ua/04_PLAYER_SEARCH.md
-      - Магазин: ua/05_SHOP.md
-      - Гаманець: ua/06_WALLET.md
-      - Metro Exchange: ua/07_METRO.md
-      - Військові звання: ua/08_RANKS.md
-      - Чат: ua/09_CHAT.md
-      - RP-команди: ua/10_RP.md
-      - Події: ua/11_EVENTS.md
-      - Адміністратори: ua/12_ADMIN.md
-      - FAQ: ua/13_FAQ.md
+      - Огляд: ua/00_INDEX.md
+
+      - Основне:
+          - Початок роботи: ua/01_START.md
+          - Профіль гравця: ua/02_PROFILE.md
+          - Клани: ua/03_CLANS.md
+          - Пошук гравців: ua/04_PLAYER_SEARCH.md
+
+      - Економіка:
+          - Магазин: ua/05_SHOP.md
+          - Гаманець: ua/06_WALLET.md
+          - Metro Exchange: ua/07_METRO.md
+
+      - Спільнота:
+          - Військові звання: ua/08_RANKS.md
+          - Чат: ua/09_CHAT.md
+          - RP-команди: ua/10_RP.md
+          - Події: ua/11_EVENTS.md
+
+      - Адміністрування:
+          - Адміністратори: ua/12_ADMIN.md
+
+      - Допомога:
+          - FAQ: ua/13_FAQ.md
 
   - Русский:
-      - Главная: ru/00_INDEX.md
-      - Начало работы: ru/01_START.md
-      - Профиль: ru/02_PROFILE.md
-      - Кланы: ru/03_CLANS.md
-      - Поиск игроков: ru/04_PLAYER_SEARCH.md
-      - Магазин: ru/05_SHOP.md
-      - Кошелёк: ru/06_WALLET.md
-      - Metro Exchange: ru/07_METRO.md
-      - Воинские звания: ru/08_RANKS.md
-      - Чат: ru/09_CHAT.md
-      - RP-команды: ru/10_RP.md
-      - События: ru/11_EVENTS.md
-      - Администраторы: ru/12_ADMIN.md
-      - FAQ: ru/13_FAQ.md
+      - Обзор: ru/00_INDEX.md
+
+      - Основное:
+          - Начало работы: ru/01_START.md
+          - Профиль игрока: ru/02_PROFILE.md
+          - Кланы: ru/03_CLANS.md
+          - Поиск игроков: ru/04_PLAYER_SEARCH.md
+
+      - Экономика:
+          - Магазин: ru/05_SHOP.md
+          - Кошелёк: ru/06_WALLET.md
+          - Metro Exchange: ru/07_METRO.md
+
+      - Сообщество:
+          - Воинские звания: ru/08_RANKS.md
+          - Чат: ru/09_CHAT.md
+          - RP-команды: ru/10_RP.md
+          - События: ru/11_EVENTS.md
+
+      - Администрирование:
+          - Администраторы: ru/12_ADMIN.md
+
+      - Помощь:
+          - FAQ: ru/13_FAQ.md
