@@ -3,8 +3,8 @@
 ### 📅 01.01.2027 — Публікація статті про Clan Base на WikiGram
 Інформація про Telegram-бота **Clan Base** (`@ClanBaseSystem_bot`) офіційно пройшла модерацію та додана до основного каталогу відкритої енциклопедії **WikiGram (Telegram Вики)**.
 
-- **Стаття на вікі:** [Clan Base](https://fandom.com)
-- **Офіційний канал:** [@ClanBase_channel](https://t.me)
+- **Стаття на вікі:** [Clan Base]([https://telegram.fandom.com/ru/wiki/Clan_Base])
+- **Офіційний канал:** [@ClanBase_channel](t.me/ClanBase_channel)
 
 ---
 
